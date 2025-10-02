@@ -1,0 +1,13 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+plotly>=5.22
+yfinance>=0.2.40
+statsmodels>=0.14.2
+scikit-learn>=1.4
+torch>=2.4
+# Optional but supported if available:
+prophet>=1.1.5
+# App
+streamlit>=1.36
+jupyter>=1.0

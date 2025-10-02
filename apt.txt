@@ -1,0 +1,7 @@
+build-essential
+gcc
+g++
+libatlas-base-dev
+libblas-dev
+liblapack-dev
+libffi-dev
